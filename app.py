@@ -57,20 +57,10 @@ st.set_page_config(
 st.title("CancerNet")
 st.caption("Breast histopathology image classification · IDC Negative vs IDC Positive")
 
-st.warning(
-    "**Research prototype only.** This dashboard presents the recorded results and "
-    "methodology of an academic CNN project. It is not a medical device, does not "
-    "provide a diagnosis, and must not be used to guide clinical decisions."
-)
-
-st.error(
-    "**Evaluation caveat:** The scores below come from the notebook's earlier "
-    "patch-wise random split. Since patches from the same patient may be highly "
-    "correlated, that split can overstate generalisation. The notebook has been "
-    "updated to use patient-grouped train, validation, and test partitions. "
-    "Rerun it on the original image dataset before treating the revised evaluation "
-    "as current. The dashboard labels the existing scores as historical."
-)
+st.caption(
+    "CNN-based histopathology image classification project · "
+    "Academic demonstration"
+  )
 
 with st.sidebar:
     st.header("Project navigation")
