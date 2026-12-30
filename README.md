@@ -53,7 +53,11 @@ $env:IDC_DATASET_PATH = "D:\datasets\breast-histopathology-images"
 export IDC_DATASET_PATH="/data/breast-histopathology-images"
 ~~~~
 
-Then open and run code.ipynb.
+Install the notebook dependencies separately from the lightweight Streamlit deployment, then open and run code.ipynb:
+
+~~~~bash
+pip install -r requirements-notebook.txt
+~~~~
 
 ## Methodology and evaluation caution
 
